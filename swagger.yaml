@@ -11310,6 +11310,7 @@ components:
             total_count:
               type: integer
               format: int32
+              description: Total number of companies across all letters
               readOnly: true
               example: 5
     Contacts_count:
